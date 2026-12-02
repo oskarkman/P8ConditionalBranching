@@ -22,7 +22,7 @@ console.log("Is A Teenager: " + isTeenager);
 console.log("Is An Adult: " + isAdult);
 
 
-//P8
+//P8 start -  statements
 if (isChild) {
   console.log("You are a child.");
 } else if (isTeenager) {
@@ -31,12 +31,14 @@ if (isChild) {
   console.log("You are an adult.");
 }
 
+// Which is greater
 if (favoriteNumber > ageOfPerson) {
   console.log("The greater number is: " + favoriteNumber);
 } else {
   console.log("The greater number is: " + ageOfPerson);
 }
 
+// Odd or even
 if (favoriteNumber % 2 === 0) {
   console.log("Your favorite number is an even number.");
 } else {
