@@ -31,3 +31,16 @@ if (isChild) {
   console.log("You are an adult.");
 }
 
+if (favoriteNumber > ageOfPerson) {
+  console.log("The greater number is: " + favoriteNumber);
+} else {
+  console.log("The greater number is: " + ageOfPerson);
+}
+
+if (favoriteNumber % 2 === 0) {
+  console.log("Your favorite number is an even number.");
+} else {
+  console.log("Your favorite number is an odd number.");
+}
+
+
